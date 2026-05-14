@@ -77,11 +77,10 @@ java_library {
     ],
 
     libs: [
-        "guava",
         "jspecify",
-        "jsr330",
     ],
     static_libs: [
+        "jsr330",
         "jakarta.inject",
     ],
     apex_available: [
